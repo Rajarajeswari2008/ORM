@@ -48,7 +48,9 @@ admin.site.register(car,caradmin)
 # OUTPUT
 Include the screenshot of your admin page.
 
-![alt text](image.png)
+
+
+![alt text](image-1.png)
 
 ![alt text](<Screenshot 2026-12-01 210648.png>)
 
